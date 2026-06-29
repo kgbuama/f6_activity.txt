@@ -1,0 +1,1 @@
+In collaborative projects, version controls play a crucial role in the whole process of a project. As everyone has their own tasks, versions are made and unmade constantly. Having versions of different phases of a project helps developers have a fall back incase of mistakes during the development process.
